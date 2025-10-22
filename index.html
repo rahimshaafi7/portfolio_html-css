@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>asaaingment 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rahim’s Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md shadow-sm z-50">
+    <div class="max-w-6xl mx-auto px-6 py-3 flex justify-between items-center">
+      <!-- Logo -->
+      <a href="#" class="text-2xl font-bold tracking-tight text-gray-900 hover:text-blue-600 transition">Rahim</a>
+      
+      <!-- Links -->
+      <ul class="hidden md:flex space-x-8 text-sm font-medium">
+        <li><a href="#home" class="hover:text-blue-600 transition">Home</a></li>
+        <li><a href="#about" class="hover:text-blue-600 transition">About</a></li>
+        <li><a href="#projects" class="hover:text-blue-600 transition">Projects</a></li>
+        <li><a href="#skills" class="hover:text-blue-600 transition">Skills</a></li>
+        <li><a href="#contact" class="hover:text-blue-600 transition">Contact</a></li>
+      </ul>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-btn" class="md:hidden flex flex-col space-y-1">
+        <span class="block w-6 h-0.5 bg-gray-700"></span>
+        <span class="block w-6 h-0.5 bg-gray-700"></span>
+        <span class="block w-6 h-0.5 bg-gray-700"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="menu" class="hidden md:hidden bg-white border-t border-gray-100">
+      <ul class="flex flex-col space-y-3 p-4 text-sm font-medium">
+        <li><a href="#home" class="hover:text-blue-600 transition">Home</a></li>
+        <li><a href="#about" class="hover:text-blue-600 transition">About</a></li>
+        <li><a href="#projects" class="hover:text-blue-600 transition">Projects</a></li>
+        <li><a href="#skills" class="hover:text-blue-600 transition">Skills</a></li>
+        <li><a href="#contact" class="hover:text-blue-600 transition">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const menu = document.getElementById('menu');
+    menuBtn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+  </script>
+
+ <!-- Add content to test scrolling -->
+  <div class="pt-24 max-w-4xl mx-auto p-6">
+    <h1 class="text-4xl font-bold mb-4"></h1>
+    <p class="text-gray-600"></p>
+    <div class="h-[px]"></div>
+  </div>
+<!-- hero section-->
+ <div id="main">
+    <div id="left">
+      <div id="text">
+        <h1>HELLO IM RAHIM FAWAD</h1>
+        <p>Hi, I’m RAHIM — a web developer focused on building efficient, responsive, and user-centered websites. I take pride in writing clean code, creating smooth interfaces, and delivering solutions that are both functional and visually appealing. My goal is to craft reliable digital experiences that help businesses and individuals stand out online.</p>
+        <button> FOR CONTACT</button>
+      </div> 
+    
+    </div>                               
+  <div id="right">
+<img src="./images/person-CqOZwXV1.png" alt="">
+  </div>
+  </div>
+<!--section end-->
+<!--main title-->
+<div id="title"><h1>PORTFOLIO</h1>
+  <P>I’m Rahim, a web developer dedicated to creating modern, responsive, and performance-driven websites. I focus on writing clean, maintainable code and building user experiences that are simple, fast, and effective. My work combines technical precision with a strong sense of design, helping clients bring their ideas to life on the web.</P>
+</div>
+<!--cards-->
+
+<div id="card div">
+
+  <div id="cards">
+    <div id="img"><img src="./images/card-1-D83uj-qZ.png" alt="" ></div>
+    <div id="card text"><h6>web developer</h6><h3>product admin dashboard</h3>
+    <p>I’m Rahim, a web developer who focuses on crafting smooth, responsive interfaces that balance aesthetic appeal with practical functionality. I enjoy building websites that not only look clean and modern but also perform efficiently across all devices. My goal is to turn ideas into digital experiences that are intuitive, reliable, and visually engaging.</p>
+  <button>Case Study</button>
+  </div>
+  </div>
+</div>
+
+<div id="card div">
+
+  <div id="cards">
+    <div id="img"><img src="./images/card-1-D83uj-qZ.png" alt="" ></div>
+    <div id="card text"><h6>web developer</h6><h3>product admin dashboard</h3>
+    <p>I’m Rahim, a web developer who focuses on crafting smooth, responsive interfaces that balance aesthetic appeal with practical functionality. I enjoy building websites that not only look clean and modern but also perform efficiently across all devices. My goal is to turn ideas into digital experiences that are intuitive, reliable, and visually engaging.</p>
+  <button>Case Study</button>
+  </div>
+  </div>
+</div>
+<div id="card div">
+
+  <div id="cards">
+    <div id="img"><img src="./images/card-1-D83uj-qZ.png" alt="" ></div>
+    <div id="card text"><h6>web developer</h6><h3>product admin dashboard</h3>
+    <p>I’m Rahim, a web developer who focuses on crafting smooth, responsive interfaces that balance aesthetic appeal with practical functionality. I enjoy building websites that not only look clean and modern but also perform efficiently across all devices. My goal is to turn ideas into digital experiences that are intuitive, reliable, and visually engaging.</p>
+  <button>Case Study</button>
+  </div>
+  </div>
+</div>
+<!--footer-->
+<footer style="background-color:#0d1117; color:#c9d1d9; text-align:center; padding:40px 20px; font-family:'Poppins', sans-serif;">
+  <h2 style="margin-bottom:10px;">Rahim</h2>
+  <p style="margin:0 0 20px;">Web Developer | Creating clean and responsive digital experiences</p>
+
+  <div style="margin-bottom:20px;">
+    <a href="https://github.com/rahimshaafi7" target="_blank" style="color:#58a6ff; margin:0 10px; text-decoration:none;">GitHub</a>
+    <a href="Rahimshaafi7@gmail.com" style="color:#58a6ff; margin:0 10px; text-decoration:none;">Email</a>
+  </div>
+
+  <p style="font-size:14px; color:#8b949e;">© 2025 Rahim. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
+</body>
+</html>

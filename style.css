@@ -1,0 +1,86 @@
+:root{
+    --title--:40px;
+    --primarycolor--:#9929fb; ;
+}
+
+
+
+
+#main{
+    
+    width: 100%;
+}
+#left{
+    
+    width: 49%;
+    display: inline-block;
+}
+#text>button{
+    padding: 10px 30px;
+    border-radius: 6px;
+    background-color: #9929fb;
+    color: white;
+    border: none;
+}
+#right{
+    
+    width: 49%;
+    display: inline-block;
+    vertical-align: middle;
+    
+}
+#text{
+    
+    margin: 70px 30px;
+}
+#text>h1{
+    font-size: 60px;
+}
+#text>p{
+font-size: 20px;
+}
+#right>img{
+    width: 80%;
+    display: inline-block;
+}
+#title{
+    width: 50%;
+    margin: 30px auto;
+    text-align: center;
+    margin-top: 60px;
+}
+#title>h1{
+    font-size: 40px;
+
+}
+#title>p{
+    color: lightslategray;
+}
+#card{
+    width: 400px;
+    border-radius: 20px;
+    border: 2px solid black;
+    display: inline-block;
+}
+#img{
+    width: 100%;
+}
+#img>img{
+    width: 30%;
+}
+#cardtext{
+    margin: 20px 30px 20px 10px;
+}
+#card text>p{
+    color: lightslategray;
+}
+#card text>button{
+    padding: 5px 10px;
+    border-radius: 10px;
+    border-color: lightslategray;
+    background-color: transparent;
+}
+#card text>button:hover{
+    border-color: var(--primarycolor--);
+    color: var(--primarycolor--);
+}
